@@ -4,7 +4,7 @@ import { resolve, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 // ── Config ──────────────────────────────────────────────────────────────
-const MODEL = 'haiku'; // 'sonnet'
+const MODEL = 'sonnet';
 const MAX_ROUNDS = 10;
 const AGENT_TIMEOUT_MS = 0; // 0 = no limit
 
