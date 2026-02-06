@@ -1,0 +1,7 @@
+node_modules/
+conversation.json
+output/
+.env
+.DS_Store
+Thumbs.db
+*.log

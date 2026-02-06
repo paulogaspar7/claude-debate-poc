@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "chat": {
+      "command": "node",
+      "args": [
+        "/Users/paulogaspar/WORK/kebom.net/github/agent-chat-poc/servers/mcp-chat.js",
+        "/Users/paulogaspar/WORK/kebom.net/github/agent-chat-poc/output/debate-2026-02-06T02-07-55/conversation.json",
+        "/Users/paulogaspar/WORK/kebom.net/github/agent-chat-poc/output/debate-2026-02-06T02-07-55"
+      ]
+    }
+  }
+}

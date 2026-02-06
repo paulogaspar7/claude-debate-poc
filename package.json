@@ -1,0 +1,13 @@
+{
+  "name": "agent-chat-poc",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Two-agent debate via MCP — Defender vs Challenger",
+  "scripts": {
+    "debate": "node scripts/orchestrator.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^3.24.0"
+  }
+}
